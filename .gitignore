@@ -1,0 +1,25 @@
+# Python虚拟环境
+.venv/
+venv/
+
+# Python缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 本地手部识别模型
+hand_landmarker.task
+
+# 与当前机位绑定的标定文件
+keyboard_calibration.json
+keyboard_calibration_backup_*.json
+keyboard_calibration.json.tmp
+
+# 本地采集数据
+midi_vision_*.csv
+*.mp4
+*.avi
+
+# 编辑器配置
+.vscode/
+.idea/
